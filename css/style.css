@@ -82,21 +82,13 @@ p, h1 {
 /* line 62, ../../../Projects_JS_Learning/m12studio_test/test_task/sass/style.sass */
 .text-paragraph__image {
   max-width: 100%;
-  height: 5.25rem;
+  height: auto;
+  max-height: 5.25rem;
   border-radius: 10rem;
 }
 
 /* line 68, ../../../Projects_JS_Learning/m12studio_test/test_task/sass/style.sass */
-.button__text {
-  font-weight: 400;
-  font-size: 1.5rem;
-  line-height: 133%;
-  text-align: center;
-  color: #000;
-}
-
-/* line 74, ../../../Projects_JS_Learning/m12studio_test/test_task/sass/style.sass */
-.button_call {
+.button {
   border: none;
   cursor: pointer;
   background-color: #fff;
@@ -105,8 +97,17 @@ p, h1 {
   transition: all 0.2s;
 }
 
+/* line 75, ../../../Projects_JS_Learning/m12studio_test/test_task/sass/style.sass */
+.button__text {
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 133%;
+  text-align: center;
+  color: #000;
+}
+
 /* line 81, ../../../Projects_JS_Learning/m12studio_test/test_task/sass/style.sass */
-.button_call:hover {
+.button:hover {
   background-color: #adedff;
 }
 
